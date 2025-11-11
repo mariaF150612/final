@@ -1,0 +1,518 @@
+/* ============================
+   Fuentes personalizadas
+============================ */
+@font-face {
+  font-family: 'Futurist';
+  src: url('FuturistFixedWidth.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Elegant';
+  src: url('CheekboneDemoRegular.ttf') format('truetype');
+}
+
+/* ============================
+   Variables de color
+============================ */
+:root {
+  --gris: #d8d8d8;
+  --cafe: rgb(116, 91, 60);
+  --beige: #F5F2EE;
+  --negro: #000000;
+}
+
+/* ============================
+   Reset
+============================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Futurist', sans-serif;
+  color: var(--gris);
+  background-color: var(--negro);
+  overflow-x: hidden;
+}
+
+/* ============================
+   Navbar minimalista
+============================ */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 80px;
+  background: none;
+  z-index: 10;
+}
+
+.logo-text {
+  font-family: 'Futurist', sans-serif;
+  font-size: 2rem;
+  color: var(--beige);
+  letter-spacing: 3px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.logo-text:hover {
+  color: var(--cafe);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: var(--beige);
+  font-weight: 500;
+  font-family: 'Futurist', sans-serif;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: var(--cafe);
+}
+
+/* ============================
+   Hero
+============================ */
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(60%) contrast(130%);
+  z-index: -1;
+}
+
+.hero-content {
+  max-width: 800px;
+  padding: 0 1rem;
+}
+
+.hero-title {
+  font-family: 'Elegant';
+  font-size: 3.5rem;
+  color: var(--beige);
+  letter-spacing: px;
+  font-size: 400px;
+  margin-top: 80px;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.hero-subtitle {
+  font-family: 'Futurist', serif;
+  font-size: 1.2rem;
+  color: var(--beige);
+  margin: 20px 0 40px;
+  font-size: 20px;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+
+.visible {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+
+/* ============================
+   Responsive
+============================ */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 20px 30px;
+  }
+
+  .hero-title {
+    font-size: 2.4rem;
+  }
+
+  .navbar ul {
+    gap: 25px;
+  }
+}
+
+ 
+.button {
+  font-family: 'Futurist', sans-serif;
+  height: 50px;
+  width: 200px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.5s ease-in-out;
+}
+
+.button:hover {
+  box-shadow: .5px .5px 150px #252525;
+}
+
+.type1::after {
+  content: "Vamos!!";
+  height: 50px;
+  width: 200px;
+  background-color: #967e5a;
+  color: #fff;
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  transform: translateY(50px);
+  font-size: 1.2rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.5s ease-in-out;
+}
+
+.type1::before {
+  content: "unete";
+
+  height: 50px;
+  width: 200px;
+  background-color: #fff;
+  color: #967e5a;
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  transform: translateY(0px) scale(1.2);
+  font-size: 1.2rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.5s ease-in-out;
+}
+
+.type1:hover::after {
+  transform: translateY(0) scale(1.2);
+}
+
+.type1:hover::before {
+  transform: translateY(-50px) scale(0) rotate(120deg);
+}
+
+
+
+.hero-heading {
+  font-family: 'Elegant'; 
+  font-size: 200px;                
+  font-weight: 700;            
+  color: var(--beige);                 
+  text-align: center;                    
+  margin-top: 80px;
+
+  transform: translateY(30px);
+  transition: opacity 1s ease, transform 1s ease;
+} 
+
+.titulo-orbita::after {
+  font-family: 'Futurist';
+  content: "";
+  display: block;
+  width: 120px;
+  height: 4px;
+  background-color: #ffb300; /* Dorado cálido */
+  border-radius: 999px;
+  opacity: 0.8;
+}
+
+body {
+  background-color: #000000;
+  background-image: url('2.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+}
+
+.seccion-galeria {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  justify-content: center;
+  align-items: center;
+}
+
+.contenedor-imagen {
+  position: relative;
+  width: 300px;
+  height: 620px;
+  border-radius: 5px;
+  overflow: hidden;
+  background-color: #efefef;
+  transition: 0.4s ease-in-out;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.5);
+  flex: 0.25;
+}
+
+.contenedor-imagen img {
+  width: 900px;
+  height: 660px;
+  object-fit: cover;
+  display: block;
+}
+
+.contenedor-imagen:hover {
+  flex: 2;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+
+@media (max-width: 600px) {
+  .galeria {
+    flex-direction: column;
+    gap: 15px;
+    overflow-y: auto;
+  }
+
+  .contenedor-imagen {
+    width: 90%;
+    height: auto;
+    flex: none;
+  }
+
+  .contenedor-imagen img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* Hero secundario — título y texto grandes */
+.orbita-section {
+  padding: 8rem 2rem;
+  text-align: center;
+  background: linear-gradient(135deg, #ddceb1, #967e5a); /* Azul → Dorado */
+  color: #fff; /* Texto en blanco para contraste */
+}
+
+/* Título muy grande, editorial y fluido */
+.orbita-heading {
+  font-family: 'Elegant';
+  margin-bottom: 1.25rem;
+  font-size: clamp(3rem, 7vw, 6rem);   /* Crece con la pantalla */
+}
+
+/* Texto grande y legible */
+.orbita-text {
+  font-family: 'Futurist', sans-serif;
+  color: var(--negro);
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.7;
+  font-size: clamp(1.5rem, 3.2vw, 2.5rem); /* Muy grande, fluido y legible */
+}
+
+
+
+/* Ajuste fino en móviles para evitar desbordes */
+@media (max-width: 420px) {
+  .orbita-heading { font-size: clamp(2.4rem, 10vw, 3.6rem); }
+  .orbita-text, .orbita-list { font-size: clamp(1.25rem, 4.5vw, 1.75rem); }
+}
+
+
+
+
+.reseñas {
+  background: url("https://i.pinimg.com/736x/65/08/b2/6508b27100c33b47739d1511a04acd82.jpg") no-repeat center center;
+  background-size: cover;
+  color: #ffffff;
+  padding: 4em 2em;
+  text-align: center;
+}
+
+.reseñas h2 {
+  font-family: 'Futurist', sans-serif;
+  font-size: 3em;
+  font-weight: 900;
+  margin-bottom: 0.5em;
+}
+
+.reseñas h3 {
+  font-family: 'Futurist', sans-serif;
+  color: var(--beige);
+  margin-bottom: 2em;
+}
+
+.lista-reseñas {
+  display: flex;
+  justify-content: center;
+  gap: 2em;
+  margin-bottom: 3em;
+}
+
+.tarjeta-reseña {
+  background-color: #F9F9F9;
+  border: 1px solid #AAAAAA;
+  padding: 2em;
+  max-width: 300px;
+  transition: transform 0.3s ease;
+}
+
+.tarjeta-reseña:hover {
+  transform: scale(1.05);
+}
+
+.tarjeta-reseña p {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1em;
+  color: var(--negro);
+}
+
+.tarjeta-reseña span {
+  display: block;
+  margin-top: 1em;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.9em;
+  color: #555555;
+}
+
+/* Formulario */
+.form-reseña {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.form-reseña label {
+  font-family: 'Futurist', sans-serif;
+  font-size: 0.9em;
+  color: var(--beige);
+  text-align: left;
+}
+
+.form-reseña input,
+.form-reseña textarea {
+  padding: 0.8em;
+  border: 1px solid #AAAAAA;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.form-reseña button {
+  
+  color: #000000;
+  padding: 1em;
+  border: 2px solid #000000;
+  font-family: 'Futurist', sans-serif;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form-reseña button:hover {
+  background-color: #000000;
+  color: #FFFFFF;
+}
+
+
+
+.hero-carousel {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* ocupa toda la pantalla */
+  overflow: hidden;
+
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 20%;
+  left: 10%;
+  color: #fff;
+  max-width: 40%;
+}
+
+.overlay h2 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.overlay p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  background: #d4af37; /* dorado elegante */
+  color: #000;
+  padding: 12px 24px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  color: #fff;
+  border: none;
+  font-size: 2rem;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.prev { left: 20px; }
+.next { right: 20px; }
